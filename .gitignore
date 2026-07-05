@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+*.o
+*.mk
+trt-cuda
+*.ncu-rep
+results.html
+.vscode/
+.DS_Store

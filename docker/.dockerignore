@@ -1,0 +1,10 @@
+.git
+build
+cmake-build-*
+__pycache__
+*.pyc
+*.onnx
+*.engine
+*.plan
+*.cache
+*.log
